@@ -10,12 +10,12 @@ I enjoy the part of software delivery where a loosely defined problem becomes cl
 
 | WorkCell series | Approach | Headline result |
 |---|---|---|
-| [Part A · Sim2Cell](https://github.com/ahmedsohail2003/workcell-partA-imitation) | Imitation learning (ACT) + domain randomization | **90% success, 87–100% robust under randomization** — incl. finding & correcting a false "0% collapse" caused by an eval-harness rendering bug |
+| [Part A · Sim2Cell](https://github.com/ahmedsohail2003/workcell-partA-imitation) | Imitation learning (ACT) + domain randomization | **90% success, 87–100% robust under randomization** — incl. finding & correcting a false "0% collapse" caused by an eval-harness rendering bug + a [claim-by-claim ACT-paper reproduction report](https://github.com/ahmedsohail2003/workcell-partA-imitation/blob/master/docs/ACT_REPRODUCTION.md) |
 | [Part B · TalkToTheCell](https://github.com/ahmedsohail2003/workcell-partB-vla) | Vision-language-action (SmolVLA 450M fine-tune, free-tier GPU) | **0% → 90%**, commanded in natural language; the same dataset moved ACT −15 and SmolVLA +35 — a two-sided architecture-vs-data study |
 | [Part C · GraspSight](https://github.com/ahmedsohail2003/workcell-partC-grasping) | Classical perception: RGB-D → point cloud → 6-DoF pose → grasp | **20/20 end-to-end picks**, 0.58 mm ICP pose error, 0.32 mm hand-eye calibration |
 | [Part D · PolicyForge](https://github.com/ahmedsohail2003/workcell-partD-rl) | Reinforcement learning + from-scratch world model | World-model planner solves Reach in **8k env steps (37× fewer than PPO)**; contact-rich Lift solved via a 4-stage reward-design study |
 | [Part E · CellOps](https://github.com/ahmedsohail2003/workcell-partE-ros2) | ROS 2: SLAM + Nav2, C++ grasp service | **12/12 Nav2 goals** on a self-built SLAM map; Part C's estimator ported to C++ at **0.000 mm parity, 3.3× faster**, served over ROS 2 |
-| [Datasets & models](https://huggingface.co/ahmedsohail2003) | 4 published LeRobot datasets + 6 model cards on 🤗 | Every result above is reproducible from public artifacts |
+| [Datasets & models](https://huggingface.co/ahmedsohail2003) | 4 published LeRobot datasets + 5 model cards on 🤗 | Every result above is reproducible from public artifacts |
 
 **Upstream open source:** Windows fixes to [LeRobot](https://github.com/huggingface/lerobot) — [#4174](https://github.com/huggingface/lerobot/pull/4174), [#4177](https://github.com/huggingface/lerobot/pull/4177), plus independent Windows verification/review of [#4121](https://github.com/huggingface/lerobot/pull/4121).
 
