@@ -1,8 +1,22 @@
 # Ahmed Sohail Butt
 
-Computer Science student at Wilfrid Laurier University building practical systems across AI, data engineering, cloud infrastructure, and payments.
+Computer Science student at Wilfrid Laurier University building practical systems across robotics & embodied AI, data engineering, cloud infrastructure, and payments.
 
 I enjoy the part of software delivery where a loosely defined problem becomes clear requirements, measurable success criteria, and working software.
+
+## 🤖 Physical AI: one simulated industrial work-cell, five learning approaches
+
+**One robot (SO-ARM100 in MuJoCo), one manipulation task, taught five different ways — with honest measurement throughout.** Every project below shares the same simulated work-cell, publishes its datasets/models, and reports failures as carefully as successes.
+
+| Project | Approach | Headline result |
+|---|---|---|
+| [sim2cell](https://github.com/ahmedsohail2003/sim2cell) | Imitation learning (ACT) + domain randomization | **90% success, 87–100% robust under randomization** — incl. finding & correcting a false "0% collapse" caused by an eval-harness rendering bug |
+| [graspsight](https://github.com/ahmedsohail2003/graspsight) | Classical perception: RGB-D → point cloud → 6-DoF pose → grasp | **20/20 end-to-end picks**, 0.58 mm ICP pose error, 0.32 mm hand-eye calibration |
+| [policyforge](https://github.com/ahmedsohail2003/policyforge) | Reinforcement learning + from-scratch world model | World-model planner solves Reach in **8k env steps (37× fewer than PPO)**; contact-rich Lift solved via a 4-stage reward-design study |
+| [talktothecell](https://github.com/ahmedsohail2003/talktothecell) | Vision-language-action (SmolVLA 450M fine-tune, free-tier GPU) | **0% → 90%**, commanded in natural language; the same dataset moved ACT −15 and SmolVLA +35 — a two-sided architecture-vs-data study |
+| [Datasets & models](https://huggingface.co/ahmedsohail2003) | 4 published LeRobot datasets + 6 model cards on 🤗 | Every result above is reproducible from public artifacts |
+
+**Upstream open source:** Windows fixes to [LeRobot](https://github.com/huggingface/lerobot) — [#4174](https://github.com/huggingface/lerobot/pull/4174), [#4177](https://github.com/huggingface/lerobot/pull/4177), plus independent Windows verification/review of [#4121](https://github.com/huggingface/lerobot/pull/4121).
 
 ## Featured work
 
@@ -42,6 +56,8 @@ Implementations of k-NN, K-Means, and a Perceptron using Python and NumPy, with 
 ## Tools I work with
 
 **Languages:** Python, SQL, Java, C#/.NET, JavaScript, C/C++
+
+**Robotics & ML:** PyTorch, LeRobot, Hugging Face, MuJoCo, RL (PPO/SAC), world models, VLA fine-tuning (SmolVLA), 6-DoF grasping, sim-to-real methodology
 
 **AI and data:** Google GenAI SDK, prompt engineering, pandas, NumPy, SQLAlchemy, ETL pipelines, statistical evaluation
 
