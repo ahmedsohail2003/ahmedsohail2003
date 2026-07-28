@@ -4,6 +4,8 @@ Computer Science student at Wilfrid Laurier University building practical system
 
 I enjoy the part of software delivery where a loosely defined problem becomes clear requirements, measurable success criteria, and working software.
 
+🌐 **Portfolio: [ahmedsohail2003.github.io](https://ahmedsohail2003.github.io/)** — the five-project WorkCell series on one page, with demos.
+
 ## 🤖 Physical AI: one simulated industrial work-cell, five learning approaches
 
 **One robot (SO-ARM100 in MuJoCo), one manipulation task, taught five different ways — with honest measurement throughout.** Every project below shares the same simulated work-cell, publishes its datasets/models, and reports failures as carefully as successes.
