@@ -19,7 +19,7 @@ I enjoy the part of software delivery where a loosely defined problem becomes cl
 | [Part E · CellOps](https://github.com/ahmedsohail2003/workcell-partE-ros2) | ROS 2: SLAM + Nav2, C++ grasp service | **12/12 Nav2 goals** on a self-built SLAM map; Part C's estimator ported to C++ at **0.000 mm parity, 3.3× faster**, served over ROS 2 |
 | [Datasets & models](https://huggingface.co/ahmedsohail2003) | 4 published LeRobot datasets + 5 model cards on 🤗 | Every result above is reproducible from public artifacts |
 
-**Upstream open source:** Windows fixes to [LeRobot](https://github.com/huggingface/lerobot) — [#4174](https://github.com/huggingface/lerobot/pull/4174), [#4177](https://github.com/huggingface/lerobot/pull/4177), plus independent Windows verification/review of [#4121](https://github.com/huggingface/lerobot/pull/4121).
+**Upstream open source:** two open pull requests to [LeRobot](https://github.com/huggingface/lerobot), currently under maintainer review — [#4174](https://github.com/huggingface/lerobot/pull/4174) (Windows Hub path normalization) and [#4177](https://github.com/huggingface/lerobot/pull/4177) (safe video-backend selection) — plus independent Windows verification of [#4121](https://github.com/huggingface/lerobot/pull/4121).
 
 ## Featured work
 
@@ -52,10 +52,6 @@ An educational e-Transfer-style system built as two Spring Boot microservices:
 - 45 JUnit, Mockito, and MockMvc tests
 - OpenAPI, Docker Compose, Kubernetes, and CI
 
-### [Machine Learning from Scratch](https://github.com/ahmedsohail2003/Machine-Learning-From-Scratch)
-
-Implementations of k-NN, K-Means, and a Perceptron using Python and NumPy, with evaluation workflows, visualizations, automated tests, and a technical report.
-
 ## Tools I work with
 
 **Languages:** Python, SQL, Java, C#/.NET, JavaScript, C/C++
@@ -76,5 +72,5 @@ Implementations of k-NN, K-Means, and a Perceptron using Python and NumPy, with 
 
 ## Contact
 
-- Email: [butt4320@mylaurier.ca](mailto:butt4320@mylaurier.ca)
+- Email: [ahmedsohaill2003@gmail.com](mailto:ahmedsohaill2003@gmail.com)
 - GitHub: [@ahmedsohail2003](https://github.com/ahmedsohail2003)
