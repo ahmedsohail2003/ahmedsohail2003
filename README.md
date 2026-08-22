@@ -4,7 +4,7 @@ Computer Science student at Wilfrid Laurier University building practical system
 
 I enjoy the part of software delivery where a loosely defined problem becomes clear requirements, measurable success criteria, and working software.
 
-🌐 **Portfolio: [ahmedsohail2003.github.io](https://ahmedsohail2003.github.io/)** — the five-project WorkCell series on one page, with demos.
+🌐 **Portfolio: [ahmedsohail2003.github.io](https://ahmedsohail2003.github.io/)** — all projects by discipline, with the five-part WorkCell series at [/workcell](https://ahmedsohail2003.github.io/workcell/).
 
 ## 🤖 Physical AI: one simulated industrial work-cell, five learning approaches
 
@@ -19,7 +19,7 @@ I enjoy the part of software delivery where a loosely defined problem becomes cl
 | [Part E · CellOps](https://github.com/ahmedsohail2003/workcell-partE-ros2) | ROS 2: SLAM + Nav2, C++ grasp service | **12/12 Nav2 goals** on a self-built SLAM map; Part C's estimator ported to C++ at **0.000 mm parity, 3.3× faster**, served over ROS 2 |
 | [Datasets & models](https://huggingface.co/ahmedsohail2003) | 4 published LeRobot datasets + 5 model cards on 🤗 | Every result above is reproducible from public artifacts |
 
-**Upstream open source:** two open pull requests to [LeRobot](https://github.com/huggingface/lerobot), currently under maintainer review — [#4174](https://github.com/huggingface/lerobot/pull/4174) (Windows Hub path normalization) and [#4177](https://github.com/huggingface/lerobot/pull/4177) (safe video-backend selection) — plus independent Windows verification of [#4121](https://github.com/huggingface/lerobot/pull/4121).
+**Upstream open source:** root-caused and fixed an unsafe video-backend selection bug in [LeRobot](https://github.com/huggingface/lerobot), **merged upstream** as a co-authored commit after maintainer review ([#4307](https://github.com/huggingface/lerobot/pull/4307), superseding my [#4177](https://github.com/huggingface/lerobot/pull/4177)); a second fix for Windows Hub path normalization is under review ([#4174](https://github.com/huggingface/lerobot/pull/4174)), plus independent Windows verification of [#4121](https://github.com/huggingface/lerobot/pull/4121).
 
 ## Featured work
 
